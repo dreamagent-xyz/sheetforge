@@ -1,12 +1,12 @@
 # SheetForge — Free Offline Microsoft Excel Alternative for Windows 10 & 11
 
-[![Release](https://img.shields.io/github/v/release/vikrant-project/sheetforge?color=107C41&label=Latest%20Version&logo=windows)](https://github.com/vikrant-project/sheetforge/releases)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0078D4?logo=windows)](https://github.com/vikrant-project/sheetforge/releases)
+[![Release](https://img.shields.io/github/v/release/dreamagent-xyz/sheetforge?color=107C41&label=Latest%20Version&logo=windows)](https://github.com/dreamagent-xyz/sheetforge/releases)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0078D4?logo=windows)](https://github.com/dreamagent-xyz/sheetforge/releases)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Cost](https://img.shields.io/badge/Price-100%25%20Free%20Forever-brightgreen)](https://github.com/vikrant-project/sheetforge)
-[![Offline](https://img.shields.io/badge/Privacy-100%25%20Offline%20%26%20Private-success)](https://github.com/vikrant-project/sheetforge)
-[![Subscriptions](https://img.shields.io/badge/Subscriptions-None-blue)](https://github.com/vikrant-project/sheetforge)
-[![Downloads](https://img.shields.io/github/downloads/vikrant-project/sheetforge/total?color=orange&logo=github)](https://github.com/vikrant-project/sheetforge/releases)
+[![Cost](https://img.shields.io/badge/Price-100%25%20Free%20Forever-brightgreen)](https://github.com/dreamagent-xyz/sheetforge)
+[![Offline](https://img.shields.io/badge/Privacy-100%25%20Offline%20%26%20Private-success)](https://github.com/dreamagent-xyz/sheetforge)
+[![Subscriptions](https://img.shields.io/badge/Subscriptions-None-blue)](https://github.com/dreamagent-xyz/sheetforge)
+[![Downloads](https://img.shields.io/github/downloads/dreamagent-xyz/sheetforge/total?color=orange&logo=github)](https://github.com/dreamagent-xyz/sheetforge/releases)
 
 > **SheetForge** is a fast, standalone, subscription-free desktop spreadsheet application for Windows 10 and 11, engineered as a free and private alternative to Microsoft Excel.
 > 
@@ -21,8 +21,8 @@ Download the latest version directly from GitHub Releases:
 
 | Version | Download Link | Type | Description |
 |---|---|---|---|
-| **Installer** | [⬇️ **Download SheetForge-Setup-x64.exe**](https://github.com/vikrant-project/sheetforge/releases/latest/download/SheetForge-Setup-x64.exe) | `.exe` Setup (3.0 MB) | Standard Windows installer. Adds Desktop & Start Menu shortcuts, file associations (`.xlsx`, `.csv`, `.tsv`, `.sheetforge`), and uninstaller. |
-| **Portable** | [⬇️ **Download SheetForge-Portable-x64.exe**](https://github.com/vikrant-project/sheetforge/releases/latest/download/SheetForge-Portable-x64.exe) | `.exe` Portable (10.7 MB) | Standalone portable executable. **Zero installation required.** Run directly from a USB drive or desktop. |
+| **Installer** | [⬇️ **Download SheetForge-Setup-x64.exe**](https://github.com/dreamagent-xyz/sheetforge/releases/latest/download/SheetForge-Setup-x64.exe) | `.exe` Setup (3.0 MB) | Standard Windows installer. Adds Desktop & Start Menu shortcuts, file associations (`.xlsx`, `.csv`, `.tsv`, `.sheetforge`), and uninstaller. |
+| **Portable** | [⬇️ **Download SheetForge-Portable-x64.exe**](https://github.com/dreamagent-xyz/sheetforge/releases/latest/download/SheetForge-Portable-x64.exe) | `.exe` Portable (10.7 MB) | Standalone portable executable. **Zero installation required.** Run directly from a USB drive or desktop. |
 
 *Compatible with Windows 11 and Windows 10 (64-bit x64).*
 
@@ -231,7 +231,7 @@ To build SheetForge locally on Windows:
 ### Setup & Development
 ```bash
 # 1. Clone the repository
-git clone https://github.com/vikrant-project/sheetforge.git
+git clone https://github.com/dreamagent-xyz/sheetforge.git
 cd sheetforge
 
 # 2. Install dependencies
@@ -270,7 +270,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 <div align="center">
 
-**Developed by [vikrant-project](https://github.com/vikrant-project)**
+**Developed by [dreamagent-xyz](https://github.com/dreamagent-xyz)**
 
 *If you find SheetForge useful, star this repository on GitHub! ⭐*
 
